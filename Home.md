@@ -1,1 +1,1 @@
-Welcome to the pk-bot-public wiki!
+Welcome to the pk-bot wiki!
